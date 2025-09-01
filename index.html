@@ -1,0 +1,112 @@
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Cards</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ 
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: #fff;
+}
+
+.card-container {
+  display: flex;
+  gap : 20px;
+}
+
+.card  {
+  width: 250px;
+  border: 3px solid #000;
+  padding: 20px;
+  border-radius: px;
+  text-align: center;
+}
+
+.card i {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+ 
+}
+
+.black-btn {
+  background: #000;
+  color: #fff;
+}
+
+.white-btn {
+  background: #fff;
+  color: #e1306c;
+}
+
+
+.card.instagram {
+  background-color: #e1306c;
+  color: white;
+  border: 3px solid black;
+}
+
+.card.instagram .btn.white-btn {
+  border: 1px solid white;
+}
+</style>
+<body>
+
+  <div class="card-container">
+    
+    <div class="card twitter">
+      <i class="fab fa-twitter"></i>
+      <h2>TWITTER</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita ullam aliquid non eligendi, nemo est neque reiciendis error?</p>
+      <button class="btn black-btn">READ MORE</button>
+    </div>
+
+    <div class="card instagram">
+      <i class="fab fa-instagram"></i>
+      <h2>INSTAGRAM</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita ullam aliquid non eligendi, nemo est neque reiciendis error?</p>
+      <button class="btn white-btn">READ MORE</button>
+    </div>
+
+    
+    <div class="card youtube">
+      <i class="fab fa-youtube"></i>
+      <h2>YOUTUBE</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita ullam aliquid non eligendi, nemo est neque reiciendis error?</p>
+      <button class="btn black-btn">READ MORE</button>
+    </div>
+  </div>
+
+</body>
+</html>
+
